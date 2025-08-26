@@ -10,6 +10,13 @@ plays videos in egui from file path or from bytes
 ## dependancies:
  - requires ffmpeg 6 or 7. follow the build instructions [here](https://github.com/zmwangx/rust-ffmpeg/wiki/Notes-on-building)
  - requires sdl2. by default, a feature is enabled to automatically compile it for you, but you are free to disable it and follow [these instructions](https://github.com/Rust-SDL2/rust-sdl2#requirements)
+
+### egui Supported Versions
+| egui-video | egui   |
+|------------|--------|
+| 0.9.x      | 0.28.x |
+| 0.10.x     | 0.32.x |
+
 ## usage:
 ```rust
 /* called once (top level initialization) */
