@@ -21,7 +21,8 @@ sdl2-bundled = ["sdl2/bundled"]
 egui = "0.32"
 atomic = "0.6"
 bytemuck = { version = "1.23", features = ["derive"]}
-ffmpeg-the-third = "2.0.1"
+ffmpeg-the-third = "3.0.2"
+libc = "0.2"
 anyhow = "1.0"
 timer = "0.2"
 chrono = "0.4"
